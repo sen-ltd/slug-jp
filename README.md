@@ -115,3 +115,9 @@ docker run --rm --entrypoint pytest slug-jp -q
 ## License
 
 MIT. See `LICENSE`.
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/slugifying-japanese-urls-is-harder-than-you-think-i-built-a-focused-cli-386l
+<!-- /sen-publish:links -->
