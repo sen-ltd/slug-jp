@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slug-jp"
+version = "0.1.0"
+description = "Japanese-aware URL slug generator. Converts mixed Japanese + ASCII text into clean URL-safe slugs via pykakasi Hepburn romanization."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "SEN 合同会社" }
+]
+requires-python = ">=3.10"
+keywords = ["slug", "japanese", "romaji", "hepburn", "url", "cli", "pykakasi"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Japanese",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Text Processing :: Linguistic",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "pykakasi>=2.2,<3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+slug-jp = "slug_jp.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sen-ltd/slug-jp"
+Issues = "https://github.com/sen-ltd/slug-jp/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
